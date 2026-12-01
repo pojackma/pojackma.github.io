@@ -1,0 +1,9 @@
+node_modules/
+web/node_modules/
+web/.output/
+web/.nitro/
+web/.vercel/
+web/.wland-local/
+web/public/distros/
+*.log
+.DS_Store

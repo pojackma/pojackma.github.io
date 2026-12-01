@@ -1,0 +1,9 @@
+{
+  "name": "unkernel-github-pages",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.14.0",
+  "scripts": {
+    "build": "pnpm -C web build"
+  }
+}
